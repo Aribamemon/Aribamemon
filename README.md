@@ -32,7 +32,7 @@ I'm a **Senior Full Stack Developer** with **6+ years** of experience building f
 ```ts
 const ariba = {
   role: "Senior Full Stack Developer",
-  experience: "6+ years",
+  experience: "7 years",
   frontend: ["React.js", "Next.js", "TypeScript", "Tailwind CSS"],
   backend: ["Node.js", "Express.js", "REST APIs", "FastAPI"],
   databases: ["MongoDB", "PostgreSQL", "Supabase", "Firebase"],

@@ -1,13 +1,13 @@
 <h1 align="center">Hi, I'm Ariba Memon 👋</h1>
 
 <p align="center">
-  <b>Senior Full Stack Developer</b><br />
+  <b>Senior Full Stack Developer · AI Engineer · Forward Deployed Engineer</b><br />
   I build web apps, Shopify stores and AI agents for businesses in the US, UK, Dubai, Africa and Pakistan.
 </p>
 
 <p align="center">
   <a href="https://www.aribamemon.com">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=2563EB&center=true&vCenter=true&width=600&lines=7+years+of+experience;MERN+Stack+%26+Next.js+Developer;AI+Agents%2C+Voice+Agents+%26+Chatbots;Shopify+%26+WordPress+Developer;Open+to+remote+roles+worldwide" alt="7 years of experience in MERN, Next.js, AI agents, Shopify and WordPress. Open to remote roles worldwide." />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=2563EB&center=true&vCenter=true&width=600&lines=7+years+of+experience;AI+Engineer;Forward+Deployed+Engineer;MERN+Stack+%26+Next.js+Developer;AI+Agents%2C+Voice+Agents+%26+Chatbots;Shopify+%26+WordPress+Developer;Open+to+remote+roles+worldwide" alt="AI Engineer and Forward Deployed Engineer. 7 years of experience in MERN, Next.js, AI agents, Shopify and WordPress. Open to remote roles worldwide." />
   </a>
 </p>
 
@@ -31,7 +31,7 @@
 
 ```ts
 const ariba = {
-  role: "Senior Full Stack Developer",
+  roles: ["Senior Full Stack Developer", "AI Engineer", "Forward Deployed Engineer"],
   experience: "7 years",
   currentlyAt: ["American Elite Innovation (US)", "Foransy"],
   focus: ["Full stack web apps", "Shopify", "AI agents"],
@@ -41,7 +41,8 @@ const ariba = {
 
 - 💼 **Now:** Full Stack Developer at **American Elite Innovation** and Senior Full Stack Shopify Developer at **Foransy**
 - 🌱 **Farmnet Africa:** built version 1 and version 2, then led web development as Lead Software Developer
-- 🤖 **AI agents:** automate real business work, including a phone **voice agent for a restaurant**
+- 🤖 **AI Engineer:** build AI agents that automate real business work, including a phone **voice agent for a restaurant**
+- 🧩 **Forward Deployed Engineer:** work directly with clients to turn their business problems into working software
 - 👩‍🏫 **Teaching:** taught **3,000+ students** as Lead Trainer at the Governor Sindh Initiative, and trained students for Atomcamp's Upskill KPK program
 - 🎤 **Speaking:** guest speaker at **ILMA University**
 
@@ -133,6 +134,30 @@ const ariba = {
 
 ---
 
+## 📜 Certifications
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Anthropic-191919?style=for-the-badge&logo=anthropic&logoColor=white" alt="Anthropic" />
+  <img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge" alt="AWS" />
+  <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+</p>
+
+| Certificate | Issued by | Year |
+| --- | --- | --- |
+| [**Claude Code 101**](https://academy.claude.com/verify/6104333b0bb08dca5ae61e54645bb62c) | Anthropic | 2026 |
+| [**Introduction to Claude Cowork**](https://academy.claude.com/verify/ea41c4a4e3dc2a82a89300c4c9e80283) | Anthropic | 2026 |
+| **Foundations of Prompt Engineering** | AWS | 2025 |
+| **Next.js App Router Fundamentals** | Vercel | 2025 |
+| [**Generative AI for Google Cloud**](https://www.skills.google/public_profiles/ec06c798-4e49-4bad-818d-dc9ce28710d6) | Google Cloud | 2023 |
+| [**Virtual Agent Development in Dialogflow CX**](https://coursera.org/share/fc9fd575b81fa49dae7ca0caf2be696d) | Google Cloud | 2023 |
+| [**Using MongoDB with Node.js**](https://learn.mongodb.com/c/lQ7LOgpTQ6CR6PWJokH17A) | MongoDB | 2023 |
+
+<p align="center"><a href="https://www.linkedin.com/in/thearibamemon/details/certifications/"><b>View all certifications on LinkedIn →</b></a></p>
+
+---
+
 ## 📊 GitHub Stats
 
 <p align="center">
@@ -146,16 +171,9 @@ const ariba = {
 
 ---
 
-## 📜 Certifications
-
-- ☸️ [Advanced Kubernetes / AKS Network & Infrastructure](https://www.udemy.com/certificate/UC-8676605d-b633-42a6-8f8d-9feb117b567d/) · Udemy
-- 🔧 [DevOps Foundations](https://www.linkedin.com/learning/certificates/06b6e5273647dafc0e563d65981c7a684cadcde288a7cc994884cb322decf66a) · LinkedIn Learning
-
----
-
 ## 🤝 Let's Work Together
 
-Need a **MERN / Next.js developer**, a **Shopify or WordPress expert**, or an **AI agent** for your business? I'm open to remote full-time and contract roles.
+Need a **Senior Full Stack developer**, an **AI Engineer**, a **Forward Deployed Engineer**, or a **Shopify or WordPress expert**? I'm open to remote full-time and contract roles.
 
 📧 **[codewitharibamemon@gmail.com](mailto:codewitharibamemon@gmail.com)**
 

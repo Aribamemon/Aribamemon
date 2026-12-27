@@ -3,15 +3,15 @@
 </p>
 
 <p align="center">
-  I build web apps, mobile apps, Shopify stores, AI agents and MCP apps for businesses in the US, UK, Dubai, Africa and Pakistan.<br />
-  Based in UTC+5, with working hours that overlap the US, UK and UAE.
+  I build web apps, mobile apps, Shopify stores, AI agents and MCP apps.<br />
+  Clients in the US, UK, Dubai, Africa and Pakistan. Based in UTC+5, overlapping US, UK and UAE hours.
 </p>
 
 <p align="center">
-  <a href="https://www.aribamemon.com"><img src="https://img.shields.io/badge/Portfolio-14213D?style=for-the-badge" height="34" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/thearibamemon"><img src="https://img.shields.io/badge/LinkedIn-14213D?style=for-the-badge" height="34" alt="LinkedIn" /></a>
-  <a href="https://www.upwork.com/freelancers/~01ad73c044740f3fe5"><img src="https://img.shields.io/badge/Upwork-14213D?style=for-the-badge" height="34" alt="Upwork" /></a>
-  <a href="mailto:codewitharibamemon@gmail.com"><img src="https://img.shields.io/badge/Hire%20Me-2563EB?style=for-the-badge" height="34" alt="Hire Me" /></a>
+  <a href="https://www.aribamemon.com"><img src="./btn-portfolio.svg" width="150" height="44" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/thearibamemon"><img src="./btn-linkedin.svg" width="150" height="44" alt="LinkedIn" /></a>
+  <a href="https://www.upwork.com/freelancers/~01ad73c044740f3fe5"><img src="./btn-upwork.svg" width="150" height="44" alt="Upwork" /></a>
+  <a href="mailto:codewitharibamemon@gmail.com"><img src="./btn-hire-me.svg" width="150" height="44" alt="Hire me" /></a>
 </p>
 
 ---
@@ -127,14 +127,6 @@ const ariba = {
 ---
 
 ## 📜 Certifications
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Anthropic-191919?style=for-the-badge&logo=anthropic&logoColor=white" alt="Anthropic" />
-  <img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge" alt="AWS" />
-  <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-</p>
 
 | Certificate | Issued by | Year |
 | --- | --- | --- |

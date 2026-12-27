@@ -1,27 +1,17 @@
-<h1 align="center">Hi, I'm Ariba Memon 👋</h1>
-
 <p align="center">
-  <b>Senior Full Stack Developer · AI Engineer · Forward Deployed Engineer</b><br />
-  I build web apps, Shopify stores and AI agents for businesses in the US, UK, Dubai, Africa and Pakistan.
+  <img src="./header.svg" width="100%" alt="Ariba Memon. Senior Full Stack Developer, AI Engineer, Forward Deployed Engineer. 7 years of experience, open to remote work." />
 </p>
 
 <p align="center">
-  <a href="https://www.aribamemon.com">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=2563EB&center=true&vCenter=true&width=600&lines=7+years+of+experience;AI+Engineer;Forward+Deployed+Engineer;MERN+Stack+%26+Next.js+Developer;AI+Agents%2C+Voice+Agents+%26+Chatbots;Shopify+%26+WordPress+Developer;Open+to+remote+roles+worldwide" alt="AI Engineer and Forward Deployed Engineer. 7 years of experience in MERN, Next.js, AI agents, Shopify and WordPress. Open to remote roles worldwide." />
-  </a>
+  I build web apps, mobile apps, Shopify stores, AI agents and MCP apps for businesses in the US, UK, Dubai, Africa and Pakistan.<br />
+  Based in UTC+5, with working hours that overlap the US, UK and UAE.
 </p>
 
 <p align="center">
-  <a href="https://www.aribamemon.com"><img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/thearibamemon"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://www.upwork.com/freelancers/~01ad73c044740f3fe5"><img src="https://img.shields.io/badge/Upwork-14A800?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork" /></a>
-  <a href="mailto:codewitharibamemon@gmail.com"><img src="https://img.shields.io/badge/Hire%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me" /></a>
-</p>
-
-<p align="center">
-  💼 <b>7 years</b> of experience &nbsp;·&nbsp; 🟢 <b>Open to remote work</b> &nbsp;·&nbsp; 🕒 <b>UTC+5</b>, overlaps US, UK and UAE
-  <br /><br />
-  <img src="https://komarev.com/ghpvc/?username=Aribamemon&label=Profile%20views&color=2563eb&style=flat" alt="Profile views" />
+  <a href="https://www.aribamemon.com"><img src="https://img.shields.io/badge/Portfolio-14213D?style=for-the-badge" height="34" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/thearibamemon"><img src="https://img.shields.io/badge/LinkedIn-14213D?style=for-the-badge" height="34" alt="LinkedIn" /></a>
+  <a href="https://www.upwork.com/freelancers/~01ad73c044740f3fe5"><img src="https://img.shields.io/badge/Upwork-14213D?style=for-the-badge" height="34" alt="Upwork" /></a>
+  <a href="mailto:codewitharibamemon@gmail.com"><img src="https://img.shields.io/badge/Hire%20Me-2563EB?style=for-the-badge" height="34" alt="Hire Me" /></a>
 </p>
 
 ---
@@ -33,7 +23,7 @@ const ariba = {
   roles: ["Senior Full Stack Developer", "AI Engineer", "Forward Deployed Engineer"],
   experience: "7 years",
   currentlyAt: ["Zalvant", "Foransy"],
-  focus: ["Full stack web apps", "Shopify", "AI agents"],
+  focus: ["Full stack web apps", "Mobile apps", "AI agents", "MCP apps", "Shopify"],
   openTo: "Remote full-time and contract roles worldwide",
 };
 ```
@@ -53,6 +43,8 @@ const ariba = {
 | --- | --- |
 | ⚛️ **Web apps & dashboards** | Full stack MERN and Next.js apps in TypeScript, with clean UI and fast load times |
 | 🤖 **AI agents & chatbots** | NLP chatbots, task automation agents and phone voice agents |
+| 🔌 **MCP apps** | MCP servers and apps that connect AI assistants like Claude and ChatGPT to your tools and data |
+| 📱 **Mobile apps** | Cross-platform iOS and Android apps with Flutter and React Native |
 | 🛒 **Shopify stores** | Custom themes, Liquid, app integrations and Next.js to Shopify migrations |
 | 🔧 **Backend & APIs** | Node.js and Express.js APIs with MongoDB, PostgreSQL and Supabase |
 | 🌐 **WordPress websites** | Business websites built and customized on WordPress |
@@ -125,10 +117,11 @@ const ariba = {
 | Area | Tools |
 | --- | --- |
 | **Frontend** | <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,materialui,html,css" alt="TypeScript, JavaScript, React, Next.js, Tailwind CSS, Material UI, HTML, CSS" /> |
+| **Mobile** | <img src="https://skillicons.dev/icons?i=flutter,dart,react" alt="Flutter, Dart, React Native" /><br />Flutter · React Native |
 | **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,python,fastapi" alt="Node.js, Express.js, Python, FastAPI" /> |
 | **Databases** | <img src="https://skillicons.dev/icons?i=mongodb,postgres,supabase,firebase" alt="MongoDB, PostgreSQL, Supabase, Firebase" /> |
 | **DevOps & tools** | <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,githubactions,vercel,git,github,vscode" alt="AWS, Docker, Kubernetes, GitHub Actions, Vercel, Git, GitHub, VS Code" /> |
-| **AI & automation** | OpenAI · AI Agents · Voice Agents · NLP · Dialogflow · Alexa Skills · n8n · Zapier |
+| **AI & automation** | OpenAI · MCP (Model Context Protocol) · AI Agents · Voice Agents · NLP · Dialogflow · Alexa Skills · n8n · Zapier |
 | **E-commerce & CMS** | Shopify · Liquid · WordPress · Sanity |
 
 ---
@@ -159,7 +152,7 @@ const ariba = {
 
 ## 🤝 Let's Work Together
 
-Need a **Senior Full Stack developer**, an **AI Engineer**, a **Forward Deployed Engineer**, or a **Shopify or WordPress expert**? I'm open to remote full-time and contract roles.
+Need a **Senior Full Stack developer**, an **AI Engineer**, a **Forward Deployed Engineer**, a **mobile app developer**, or a **Shopify or WordPress expert**? I'm open to remote full-time and contract roles.
 
 📧 **[codewitharibamemon@gmail.com](mailto:codewitharibamemon@gmail.com)**
 

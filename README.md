@@ -19,9 +19,8 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Experience-7%20years-2563EB?style=flat" alt="Experience: 7 years" />
-  <img src="https://img.shields.io/badge/Status-Open%20to%20remote%20work-22c55e?style=flat" alt="Status: open to remote work" />
-  <img src="https://img.shields.io/badge/Timezone-UTC%2B5%20%C2%B7%20overlaps%20US%2FUK%2FUAE-64748b?style=flat" alt="Timezone: UTC+5, overlaps US, UK and UAE" />
+  💼 <b>7 years</b> of experience &nbsp;·&nbsp; 🟢 <b>Open to remote work</b> &nbsp;·&nbsp; 🕒 <b>UTC+5</b>, overlaps US, UK and UAE
+  <br /><br />
   <img src="https://komarev.com/ghpvc/?username=Aribamemon&label=Profile%20views&color=2563eb&style=flat" alt="Profile views" />
 </p>
 
@@ -33,13 +32,13 @@
 const ariba = {
   roles: ["Senior Full Stack Developer", "AI Engineer", "Forward Deployed Engineer"],
   experience: "7 years",
-  currentlyAt: ["American Elite Innovation (US)", "Foransy"],
+  currentlyAt: ["Zalvant", "Foransy"],
   focus: ["Full stack web apps", "Shopify", "AI agents"],
   openTo: "Remote full-time and contract roles worldwide",
 };
 ```
 
-- 💼 **Now:** Full Stack Developer at **American Elite Innovation** and Senior Full Stack Shopify Developer at **Foransy**
+- 💼 **Now:** Full Stack Developer at **Zalvant** and Senior Full Stack Shopify Developer at **Foransy**
 - 🌱 **Farmnet Africa:** built version 1 and version 2, then led web development as Lead Software Developer
 - 🤖 **AI Engineer:** build AI agents that automate real business work, including a phone **voice agent for a restaurant**
 - 🧩 **Forward Deployed Engineer:** work directly with clients to turn their business problems into working software
@@ -155,19 +154,6 @@ const ariba = {
 | [**Using MongoDB with Node.js**](https://learn.mongodb.com/c/lQ7LOgpTQ6CR6PWJokH17A) | MongoDB | 2023 |
 
 <p align="center"><a href="https://www.linkedin.com/in/thearibamemon/details/certifications/"><b>View all certifications on LinkedIn →</b></a></p>
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Aribamemon&show_icons=true&theme=tokyonight&hide_border=true" alt="Ariba's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aribamemon&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Aribamemon&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-</p>
 
 ---
 
